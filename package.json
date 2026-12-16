@@ -9,7 +9,7 @@
         "laravel-vite-plugin": "^3.2.0",
         "playwright": "^1.64.0",
         "sass": "^1.105.1",
-        "vite": "^8.3.4"
+        "vite": "^8.4.4"
     },
     "dependencies": {
         "@hotwired/turbo": "^8.0.23",
